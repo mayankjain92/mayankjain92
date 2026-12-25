@@ -43,5 +43,3 @@
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img alt="git push origin main — Everything up-to-date" src="profile/cards/footer-light.svg" width="100%"></picture>
 </p>
-
-<sub>Stats, languages, and streak cards currently show sample data until <code>GITHUB_TOKEN</code> runs in GitHub Actions.</sub>
