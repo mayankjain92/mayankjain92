@@ -1,104 +1,47 @@
-# Hi — I'm Mayank 👋
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img alt="MAYANK — Full-stack &amp; AI product engineer · B.Tech CSE &#39;27" src="profile/cards/header-light.svg" width="100%"></picture>
+</p>
 
-I build polished web and mobile experiences driven by thoughtful APIs and pragmatic engineering. I ship prototypes fast and iterate them into production-ready apps — with a focus on TypeScript-first stacks, API-first design, and clear UX.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img alt="About — git log timeline" src="profile/cards/about-light.svg" width="100%"></picture>
+</p>
 
----
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img alt="Tech stack: TypeScript, JavaScript, Java, Next.js, React, Tailwind, Node.js, Express, PostgreSQL, MongoDB, Redis, Zod, Gemini, Docker, pnpm, Git" src="profile/cards/stack-light.svg" width="100%"></picture>
+</p>
 
-## Spotlight projects
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img alt="GitHub stats" src="profile/cards/stats-light.svg" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img alt="Top programming languages" src="profile/cards/languages-light.svg" width="49%"></picture>
+</p>
 
-### mysterymessage — mysterious, delightful messaging (LIVE)
-🔗 https://mysterymessage-bice.vercel.app  
-A TypeScript + Next.js app (Next 16, React 19) built as a full-stack messaging playground that emphasizes privacy, message verification and modern email/notifications. Key tech and deps: Next.js, React, TypeScript, next-auth, Mongoose/MongoDB, OpenAI & Google generative AI integrations, Nodemailer/Resend for email, Tailwind/Shadcn UI.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img alt="GitHub contribution graph and streaks" src="profile/cards/streak-light.svg" width="100%"></picture>
+</p>
 
-What stands out
-- Full Next.js app with TypeScript-first config (strict TS, path aliases).
-- AI/LLM-ready: openai + generative AI packages configured.
-- Email flows and verification (resend / nodemailer + react-email components).
-- Deployed to Vercel (link above).
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img alt="Featured projects" src="profile/cards/projects-heading-light.svg" width="100%"></picture>
+</p>
 
-Quick local dev
-```bash
-# from repo root
-npm install
-npm run dev        # runs: next dev --webpack
-```
+<p align="center">
+  <a href="https://github.com/mayankjain92/llm-gateway"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img alt="llm-gateway — Express API gateway &amp; Next.js dashboard with SHA-256 keys, Redis caching, rate limiting, and A/B evals." src="profile/cards/project-1-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/mayankjain92/knowledgebase-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img alt="knowledgebase-ai — Full-stack RAG document Q&amp;A with pgvector semantic search, source citations, and SSE streaming." src="profile/cards/project-2-light.svg" width="49%"></picture></a>
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/mayankjain92/prep-os"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img alt="prep-os — Placement tracker in a pnpm monorepo with Gemini function calling, Redis caching, and JWT auth." src="profile/cards/project-3-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/mayankjain92/mailiac"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img alt="mailiac — AI email forensics platform for BEC and phishing detection — SIH 2026 Top 50 internal finalist." src="profile/cards/project-4-light.svg" width="49%"></picture></a>
+</p>
 
-### prep-os — monorepo in progress (your current focus)
-🔗 https://github.com/mayankjain92/prep-os  
-Monorepo scaffold using pnpm workspaces. The repository contains `apps/` and `packages/` folders, a workspace file, and a docker-compose to run supporting services. This is the multi-package foundation for a multi-app system — ideal for composing shared UI, API and infra tooling.
+<p align="center">
+  <a href="https://github.com/mayankjain92"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img alt="GitHub (@mayankjain92)" src="profile/cards/link-1-light.svg" width="23%"></picture></a>
+  <a href="https://www.linkedin.com/in/mayank-jain-cse"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img alt="LinkedIn (in/mayank-jain-cse)" src="profile/cards/link-2-light.svg" width="23%"></picture></a>
+  <a href="https://mayankjain-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img alt="Portfolio (mayankjain.vercel)" src="profile/cards/link-3-light.svg" width="23%"></picture></a>
+  <a href="mailto:mayankjain96725@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img alt="Email (mayankjain96725@gmail.com)" src="profile/cards/link-4-light.svg" width="23%"></picture></a>
+</p>
 
-What stands out
-- pnpm workspace (pnpm-workspace.yaml + pnpm-lock.yaml).
-- Docker Compose provided for local infra orchestration.
-- Structured for multiple apps & packages (apps/ & packages/).
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img alt="git push origin main — Everything up-to-date" src="profile/cards/footer-light.svg" width="100%"></picture>
+</p>
 
-Quick local dev (typical for this layout)
-```bash
-# from monorepo root
-pnpm install
-# inspect apps/ to pick which app to run, e.g.:
-cd apps/<app-name>
-pnpm install
-pnpm dev
-# or run workspace scripts if defined
-```
-
----
-
-### chat-app — classic client/server chat demo (report included)
-🔗 https://github.com/mayankjain92/chat-app  
-A JavaScript-first chat demo with separate `client/` and `server/` directories and a detailed PROJECT_REPORT. Great for demonstrating real-time flows and basic messaging architectures.
-
-What stands out
-- Clear client / server split for chat logic, sockets, and API endpoints.
-- In-repo project report describing design decisions and architecture.
-- Lightweight, easy to run and iterate.
-
-Quick local dev
-```bash
-# inspect /client and /server for start scripts
-cd client && npm install && npm run dev
-cd server && npm install && npm run dev
-```
-
----
-
-### portfolio — personal site (Next.js)
-🔗 https://mayankajain-portfolio.vercel.app  
-Your public portfolio built with Next.js + Tailwind, showcasing projects and contact info.
-
-Quick local dev
-```bash
-npm install
-npm run dev
-# open http://localhost:3000
-```
-
----
-
-## Tech snapshot
-- Primary languages: TypeScript (majority), JavaScript, CSS/Tailwind
-- Frontend: Next.js, React, shadcn UI, Tailwind
-- Backend/databases: Node.js, Express-style APIs, MongoDB (Mongoose)
-- AI & integrations: openai, @google/generative-ai, ai (client libs)
-- Monorepo & tooling: pnpm workspaces, Docker Compose, TypeScript strict config
-
----
-
-## How I approach projects
-- API-first: design the contract, then implement and test.
-- Prototyping fast: ship a minimal, usable flow, then iterate.
-- Practical infra: local dev with docker/pnpm; deploy on Vercel or container hosts.
-- Testing & validation: strict typing, schema validation (zod), and small, testable components.
-
----
-
-## Want to explore specific things in these repos?
-- mysterymessage: I can highlight the authentication & email verification flow, or document LLM integration points (OpenAI + Google Generative AI).
-- prep-os: I can list the workspace packages and recommend workspace-level scripts for dev/test/deploy.
-- chat-app: I can extract the real-time architecture (socket choices, message persistence) and produce a minimal run & test guide.
-- portfolio: I can add screenshots, CI/Vercel badges, and a “What I built” showcase section that links to specific commits or demos.
-
-Thanks for trusting me with your profile — explore the links above and feel free to copy this README into your profile repo to make it the landing page for visitors. 🚀
+<sub>Stats, languages, and streak cards currently show sample data until <code>GITHUB_TOKEN</code> runs in GitHub Actions.</sub>

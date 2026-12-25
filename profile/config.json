@@ -1,0 +1,143 @@
+{
+  "username": "mayankjain92",
+  "name": "MAYANK",
+  "role": "Full-stack & AI product engineer · B.Tech CSE '27",
+  "location": "Jaipur, India",
+  "photo": "avatar.png",
+  "photoCrop": {
+    "left": 200,
+    "top": 380,
+    "width": 1200,
+    "height": 1200
+  },
+  "about": [
+    {
+      "message": "feat: ship LLM Gateway with Redis caching & A/B evals",
+      "date": "2026-12-16"
+    },
+    {
+      "message": "feat: build KnowledgeBase AI RAG with pgvector & SSE",
+      "date": "2026-11-22"
+    },
+    {
+      "message": "feat: launch Prep OS monorepo & Gemini AI mentor",
+      "date": "2026-10-05"
+    },
+    {
+      "message": "init: B.Tech CSE at JECRC & full-stack journey",
+      "date": "2023-08-01"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Zod", "icon": "zod" },
+    { "name": "Gemini", "icon": "googlegemini" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "pnpm", "icon": "pnpm" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "llm-gateway",
+      "url": "https://github.com/mayankjain92/llm-gateway",
+      "description": "Express API gateway & Next.js dashboard with SHA-256 keys, Redis caching, rate limiting, and A/B evals.",
+      "language": "TypeScript",
+      "tags": ["redis", "postgres", "ai"]
+    },
+    {
+      "name": "knowledgebase-ai",
+      "url": "https://github.com/mayankjain92/knowledgebase-ai",
+      "description": "Full-stack RAG document Q&A with pgvector semantic search, source citations, and SSE streaming.",
+      "language": "TypeScript",
+      "tags": ["pgvector", "rag", "sse"]
+    },
+    {
+      "name": "prep-os",
+      "url": "https://github.com/mayankjain92/prep-os",
+      "description": "Placement tracker in a pnpm monorepo with Gemini function calling, Redis caching, and JWT auth.",
+      "language": "TypeScript",
+      "tags": ["pnpm", "gemini", "redis"]
+    },
+    {
+      "name": "mailiac",
+      "url": "https://github.com/mayankjain92/mailiac",
+      "description": "AI email forensics platform for BEC and phishing detection — SIH 2026 Top 50 internal finalist.",
+      "language": "TypeScript",
+      "tags": ["security", "backend", "ai"]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "handle": "@mayankjain92",
+      "url": "https://github.com/mayankjain92",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "in/mayank-jain-cse",
+      "url": "https://www.linkedin.com/in/mayank-jain-cse",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Portfolio",
+      "handle": "mayankjain.vercel",
+      "url": "https://mayankjain-portfolio.vercel.app",
+      "icon": "vercel"
+    },
+    {
+      "name": "Email",
+      "handle": "mayankjain96725@gmail.com",
+      "url": "mailto:mayankjain96725@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "avatarShades": [
+        "#F7DDD8",
+        "#F4B9B1",
+        "#EE8B81",
+        "#E1141A",
+        "#BC1015",
+        "#9A0B10",
+        "#5E070A"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "avatarShades": [
+        "#3D0B0E",
+        "#641015",
+        "#8F141A",
+        "#BD151B",
+        "#E1141A",
+        "#F0585D",
+        "#FBA6A0"
+      ]
+    }
+  },
+  "languagePalette": {
+    "light": ["#E1141A", "#9A0B10", "#F08A80", "#D95D39", "#7A5E5A", "#F7C6BF"],
+    "dark": ["#FF5A5E", "#E1141A", "#F08A80", "#D96B4F", "#A98F8B", "#9A1218"]
+  }
+}
